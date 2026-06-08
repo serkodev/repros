@@ -1,0 +1,9 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "tasks": {
+    "build:app": {
+      "outputs": ["dist/**", ".output/**", ".nuxt/**"],
+      "outputLogs": "new-only"
+    }
+  }
+}
