@@ -1,0 +1,25 @@
+{
+  "name": "nuxt-app",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "postinstall": "nuxt prepare",
+    "build:tsx": "tsx ./nuxt.mts build",
+    "build:bun": "pnpx bun@1.2.20 ./nuxt.mts build",
+    "build:ts-node": "node --loader ts-node/esm --no-warnings ./nuxt.mts build"
+  },
+  "dependencies": {
+    "nuxt": "^4.0.3",
+    "vue": "^3.5.18",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@nuxt/cli": "^3.28.0",
+    "sass-embedded": "^1.90.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.4"
+  },
+  "engines": {
+    "node": ">=20.12.0"
+  }
+}
