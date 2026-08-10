@@ -1,0 +1,14 @@
+{
+	"include": ["src/**/*.ts", "src/**/*.vue"],
+	"compilerOptions": {
+		"target": "esnext",
+		"module": "esnext",
+		"moduleResolution": "bundler",
+		"strict": true,
+		"noEmit": true,
+		"jsx": "preserve",
+		"paths": {
+			"@a/*": ["./src/*"]
+		}
+	}
+}
